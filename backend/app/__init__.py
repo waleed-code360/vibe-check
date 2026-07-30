@@ -1,0 +1,2 @@
+"""VibeCheck FastAPI application package."""
+
